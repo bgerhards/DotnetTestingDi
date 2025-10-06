@@ -1,0 +1,34 @@
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.suo
+*.user
+*.userprefs
+*.pdb
+*.dll
+*.exe
+
+# Rider-specific files
+.idea/
+*.DotSettings
+*.DotSettings.user
+
+# Visual Studio files (if applicable)
+.vs/
+
+# Package files
+packages/
+*.nupkg
+
+# Test results
+TestResults/
+
+# Logs
+logs/
+*.log
+
+# Miscellaneous
+Thumbs.db
+Desktop.ini
